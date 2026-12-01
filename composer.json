@@ -17,7 +17,7 @@
   "require": {
     "php":                         "^8.2",
     "sad_spirit/pg_gateway":       "^1.0",
-    "symfony/expression-language": "^7.4"
+    "symfony/expression-language": "^7.4|^8.2"
   },
   "require-dev":  {
     "psr/cache":              "^3.0",
